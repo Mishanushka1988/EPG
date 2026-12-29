@@ -15,6 +15,7 @@
   <channel id="AsTV.ru"><display-name>АсТВ</display-name><icon src="https://raw.githubusercontent.com/Mishanushka1988/epg/main/logos/AsTV.png"/></channel>
   <channel id="TVK.ru"><display-name>ТВК</display-name><icon src="https://raw.githubusercontent.com/Mishanushka1988/epg/main/logos/TVK.png"/></channel>
   <channel id="TVMost.ru"><display-name>ТВ Мост</display-name><icon src="https://raw.githubusercontent.com/Mishanushka1988/epg/main/logos/TVMost.png"/></channel>
+  <channel id="STV.ru"><display-name>СТВ Стрежевой</display-name><icon src="https://raw.githubusercontent.com/Mishanushka1988/epg/main/logos/STV.png"/></channel>
   <programme start="20261228060000 +0300" stop="20261228070000 +0300" channel="ZaTV.ru"><title lang="ru">Корпорация будущего. Док. фильм. 1, 2 эпизод</title></programme>
   <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="ZaTV.ru"><title lang="ru">Интервью. Передача</title></programme>
   <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="ZaTV.ru"><title lang="ru">Новости</title></programme>
@@ -3740,4 +3741,234 @@
   <programme start="20270104220000 +0700" stop="20270104230000 +0700" channel="TVMost.ru"><title lang="ru">Новогоднее счастье (Царевна-лягушка)</title></programme>
   <programme start="20270104230000 +0700" stop="20270104233000 +0700" channel="TVMost.ru"><title lang="ru">Знай себе цену (Дед Мороз меняет профессию)</title></programme>
   <programme start="20270104233000 +0700" stop="20270105003000 +0700" channel="TVMost.ru"><title lang="ru">Наследие преподобного Германа Аляскинского (2-я серия)</title></programme>
+  <programme start="20261228070000 +0700" stop="20261228072000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261228072000 +0700" stop="20261228073000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261228073000 +0700" stop="20261228080000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская подарков из шоколада</title></programme>
+  <programme start="20261228080000 +0700" stop="20261228083000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодний стол в СССР</title></programme>
+  <programme start="20261228083000 +0700" stop="20261228090000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодний выпуск</title></programme>
+  <programme start="20261228090000 +0700" stop="20261228110000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 165 и 166 серии</title></programme>
+  <programme start="20261228110000 +0700" stop="20261228120000 +0700" channel="STV.ru"><title lang="ru">«НЛП. Дети»</title></programme>
+  <programme start="20261228120000 +0700" stop="20261228123000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская подарков из шоколада</title></programme>
+  <programme start="20261228123000 +0700" stop="20261228125000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261228125000 +0700" stop="20261228130000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261228130000 +0700" stop="20261228140000 +0700" channel="STV.ru"><title lang="ru">«Украденная свадьба» (т/с), 3 серия</title></programme>
+  <programme start="20261228140000 +0700" stop="20261228180000 +0700" channel="STV.ru"><title lang="ru">«Богатые тоже плачут» (т/с), 115-118 серии</title></programme>
+  <programme start="20261228180000 +0700" stop="20261228183000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская подарков из шоколада (субтитры)</title></programme>
+  <programme start="20261228183000 +0700" stop="20261228193000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 167 серия</title></programme>
+  <programme start="20261228193000 +0700" stop="20261228195000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261228195000 +0700" stop="20261228200000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261228200000 +0700" stop="20261228210000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 168 серия</title></programme>
+  <programme start="20261228210000 +0700" stop="20261228230000 +0700" channel="STV.ru"><title lang="ru">«Новогоднее счастье» (т/с), 1 и 2 серии</title></programme>
+  <programme start="20261228230000 +0700" stop="20261228233000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская подарков из шоколада</title></programme>
+  <programme start="20261228233000 +0700" stop="20261228235000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261228235000 +0700" stop="20261229000000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261229000000 +0700" stop="20261229010000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20261229010000 +0700" stop="20261229015500 +0700" channel="STV.ru"><title lang="ru">«Брак по-соседски» (т/с), 1 серия</title></programme>
+  <programme start="20261229015500 +0700" stop="20261229043500 +0700" channel="STV.ru"><title lang="ru">«Богатые тоже плачут» (т/с), 115-117 серии</title></programme>
+  <programme start="20261229043500 +0700" stop="20261229063000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 167 и 168 серии</title></programme>
+  <programme start="20261229063000 +0700" stop="20261229070000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Художник (субтитры)</title></programme>
+  <programme start="20261229070000 +0700" stop="20261229072000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261229072000 +0700" stop="20261229073000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261229073000 +0700" stop="20261229080000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Дед Мороз меняет профессию</title></programme>
+  <programme start="20261229080000 +0700" stop="20261229083000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская подарков из шоколада</title></programme>
+  <programme start="20261229083000 +0700" stop="20261229090000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Производство новогоднего декора</title></programme>
+  <programme start="20261229090000 +0700" stop="20261229110000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 167 и 168 серии</title></programme>
+  <programme start="20261229110000 +0700" stop="20261229120000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском»</title></programme>
+  <programme start="20261229120000 +0700" stop="20261229123000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Дед Мороз меняет профессию</title></programme>
+  <programme start="20261229123000 +0700" stop="20261229125000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261229125000 +0700" stop="20261229130000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261229130000 +0700" stop="20261229140000 +0700" channel="STV.ru"><title lang="ru">«Украденная свадьба» (т/с), 4 серия</title></programme>
+  <programme start="20261229140000 +0700" stop="20261229180000 +0700" channel="STV.ru"><title lang="ru">«Богатые тоже плачут» (т/с), 119-122 серии</title></programme>
+  <programme start="20261229180000 +0700" stop="20261229183000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Дед Мороз меняет профессию (субтитры)</title></programme>
+  <programme start="20261229183000 +0700" stop="20261229193000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 169 серия</title></programme>
+  <programme start="20261229193000 +0700" stop="20261229195000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261229195000 +0700" stop="20261229200000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261229200000 +0700" stop="20261229203000 +0700" channel="STV.ru"><title lang="ru">«Крупным планом"</title></programme>
+  <programme start="20261229203000 +0700" stop="20261229210000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Кондитер (субтитры)</title></programme>
+  <programme start="20261229210000 +0700" stop="20261229230000 +0700" channel="STV.ru"><title lang="ru">«Новогоднее счастье» (т/с), 3 и 4 серии</title></programme>
+  <programme start="20261229230000 +0700" stop="20261229233000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Дед Мороз меняет профессию</title></programme>
+  <programme start="20261229233000 +0700" stop="20261229235000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261229235000 +0700" stop="20261230000000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261230000000 +0700" stop="20261230010000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20261230010000 +0700" stop="20261230015500 +0700" channel="STV.ru"><title lang="ru">«Брак по-соседски» (т/с), 2 серия</title></programme>
+  <programme start="20261230015500 +0700" stop="20261230043500 +0700" channel="STV.ru"><title lang="ru">«Богатые тоже плачут» (т/с), 118-120 серии</title></programme>
+  <programme start="20261230043500 +0700" stop="20261230063000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 169 и 170 серии</title></programme>
+  <programme start="20261230063000 +0700" stop="20261230070000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Трудный выбор (субтитры)</title></programme>
+  <programme start="20261230070000 +0700" stop="20261230072000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261230072000 +0700" stop="20261230073000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261230073000 +0700" stop="20261230080000 +0700" channel="STV.ru"><title lang="ru">«Крупным планом"</title></programme>
+  <programme start="20261230080000 +0700" stop="20261230083000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Дед Мороз меняет профессию</title></programme>
+  <programme start="20261230083000 +0700" stop="20261230090000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Кондитер</title></programme>
+  <programme start="20261230090000 +0700" stop="20261230110000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 169 и 170 серии</title></programme>
+  <programme start="20261230110000 +0700" stop="20261230120000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском»</title></programme>
+  <programme start="20261230120000 +0700" stop="20261230123000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Короткое слово «нет»</title></programme>
+  <programme start="20261230123000 +0700" stop="20261230125000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261230125000 +0700" stop="20261230130000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261230130000 +0700" stop="20261230140000 +0700" channel="STV.ru"><title lang="ru">«Брак по-соседски» (т/с), 1 серия</title></programme>
+  <programme start="20261230140000 +0700" stop="20261230160000 +0700" channel="STV.ru"><title lang="ru">«Богатые тоже плачут» (т/с), 123 и 124 серии</title></programme>
+  <programme start="20261230160000 +0700" stop="20261230180000 +0700" channel="STV.ru"><title lang="ru">«Новогодний пассажир» (т/с), 1 и 2 серии</title></programme>
+  <programme start="20261230180000 +0700" stop="20261230183000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Короткое слово «нет» (субтитры)</title></programme>
+  <programme start="20261230183000 +0700" stop="20261230193000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 171 серия</title></programme>
+  <programme start="20261230193000 +0700" stop="20261230195000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261230195000 +0700" stop="20261230200000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261230200000 +0700" stop="20261230210000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 172 серия</title></programme>
+  <programme start="20261230210000 +0700" stop="20261230223000 +0700" channel="STV.ru"><title lang="ru">«Брак по-соседски» (т/с), 1 и 2 серии</title></programme>
+  <programme start="20261230223000 +0700" stop="20261230230000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Трудный выбор</title></programme>
+  <programme start="20261230230000 +0700" stop="20261230233000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Короткое слово «нет»</title></programme>
+  <programme start="20261230233000 +0700" stop="20261230235000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261230235000 +0700" stop="20261231000000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261231000000 +0700" stop="20261231010000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20261231010000 +0700" stop="20261231043000 +0700" channel="STV.ru"><title lang="ru">«Богатые тоже плачут» (т/с), 121-124 серии</title></programme>
+  <programme start="20261231043000 +0700" stop="20261231070000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 171-173 серии</title></programme>
+  <programme start="20261231070000 +0700" stop="20261231072000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261231072000 +0700" stop="20261231073000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261231073000 +0700" stop="20261231080000 +0700" channel="STV.ru"><title lang="ru">«Здравый подход. Я стану мамой». Планирование беременности</title></programme>
+  <programme start="20261231080000 +0700" stop="20261231083000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Короткое слово «нет»</title></programme>
+  <programme start="20261231083000 +0700" stop="20261231110000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 171-173 серии</title></programme>
+  <programme start="20261231110000 +0700" stop="20261231120000 +0700" channel="STV.ru"><title lang="ru">«Это нормально»</title></programme>
+  <programme start="20261231120000 +0700" stop="20261231123000 +0700" channel="STV.ru"><title lang="ru">«Здравый подход. Я стану мамой». Планирование беременности</title></programme>
+  <programme start="20261231123000 +0700" stop="20261231125000 +0700" channel="STV.ru"><title lang="ru">«Факт"</title></programme>
+  <programme start="20261231125000 +0700" stop="20261231130000 +0700" channel="STV.ru"><title lang="ru">«Ежедневник"</title></programme>
+  <programme start="20261231130000 +0700" stop="20261231140000 +0700" channel="STV.ru"><title lang="ru">«Брак по-соседски» (т/с), 2 серия</title></programme>
+  <programme start="20261231140000 +0700" stop="20261231180000 +0700" channel="STV.ru"><title lang="ru">«Новогоднее счастье» (т/с), 1-4 серии</title></programme>
+  <programme start="20261231180000 +0700" stop="20261231183000 +0700" channel="STV.ru"><title lang="ru">«Здравый подход. Я стану мамой». Планирование беременности (субтитры)</title></programme>
+  <programme start="20261231183000 +0700" stop="20261231203000 +0700" channel="STV.ru"><title lang="ru">«Все дозволено» (т/с), 172 и 173 серии</title></programme>
+  <programme start="20261231203000 +0700" stop="20261231223000 +0700" channel="STV.ru"><title lang="ru">«Новогодний пассажир» (т/с), 1 и 2 серии</title></programme>
+  <programme start="20261231223000 +0700" stop="20261231233000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Магия искусства»</title></programme>
+  <programme start="20261231233000 +0700" stop="20261231235500 +0700" channel="STV.ru"><title lang="ru">Новый год на «Продвижении»</title></programme>
+  <programme start="20261231235500 +0700" stop="20270101000500 +0700" channel="STV.ru"><title lang="ru">С Новым 2027 годом!</title></programme>
+  <programme start="20270101000500 +0700" stop="20270101070000 +0700" channel="STV.ru"><title lang="ru">Новый год на «Продвижении»</title></programme>
+  <programme start="20270101070000 +0700" stop="20270101110000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270101110000 +0700" stop="20270101120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Магия искусства»</title></programme>
+  <programme start="20270101120000 +0700" stop="20270101130000 +0700" channel="STV.ru"><title lang="ru">«Это нормально». Новый год как психологическая практика (субтитры)</title></programme>
+  <programme start="20270101130000 +0700" stop="20270101133000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская подарков из шоколада</title></programme>
+  <programme start="20270101133000 +0700" stop="20270101140000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Кондитер</title></programme>
+  <programme start="20270101140000 +0700" stop="20270101143000 +0700" channel="STV.ru"><title lang="ru">«Здравый подход. Я стану мамой». Планирование беременности (субтитры)</title></programme>
+  <programme start="20270101143000 +0700" stop="20270101150000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Советские рецепты для новогоднего стола (субтитры)</title></programme>
+  <programme start="20270101150000 +0700" stop="20270101230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 1-10 серии</title></programme>
+  <programme start="20270101230000 +0700" stop="20270102030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270102030000 +0700" stop="20270102070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 1-5 серии</title></programme>
+  <programme start="20270102070000 +0700" stop="20270102080000 +0700" channel="STV.ru"><title lang="ru">«Классики». Михаил Голиков</title></programme>
+  <programme start="20270102080000 +0700" stop="20270102090000 +0700" channel="STV.ru"><title lang="ru">«Классики». Максим Герасименко</title></programme>
+  <programme start="20270102090000 +0700" stop="20270102100000 +0700" channel="STV.ru"><title lang="ru">«Классики». Галина Хабибуллина</title></programme>
+  <programme start="20270102100000 +0700" stop="20270102110000 +0700" channel="STV.ru"><title lang="ru">«Классики». Ирина Пудова</title></programme>
+  <programme start="20270102110000 +0700" stop="20270102120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Елкин век»</title></programme>
+  <programme start="20270102120000 +0700" stop="20270102130000 +0700" channel="STV.ru"><title lang="ru">«НЛП. Дети». Новый год с папой (субтитры)</title></programme>
+  <programme start="20270102130000 +0700" stop="20270102133000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Производство новогоднего декора</title></programme>
+  <programme start="20270102133000 +0700" stop="20270102140000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Дед Мороз меняет профессию</title></programme>
+  <programme start="20270102140000 +0700" stop="20270102143000 +0700" channel="STV.ru"><title lang="ru">«Здравый подход». Как избежать новогоднего стресса? (субтитры)</title></programme>
+  <programme start="20270102143000 +0700" stop="20270102150000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодний выпуск (субтитры)</title></programme>
+  <programme start="20270102150000 +0700" stop="20270102230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 6-15 серии</title></programme>
+  <programme start="20270102230000 +0700" stop="20270103030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270103030000 +0700" stop="20270103070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 6-10 серии</title></programme>
+  <programme start="20270103070000 +0700" stop="20270103090000 +0700" channel="STV.ru"><title lang="ru">Студия «ПИРС» представляет. «Не по плану». Группа «На-На»</title></programme>
+  <programme start="20270103090000 +0700" stop="20270103100000 +0700" channel="STV.ru"><title lang="ru">Студия «ПИРС» представляет. «Сольник». Группа Gold Strelki</title></programme>
+  <programme start="20270103100000 +0700" stop="20270103110000 +0700" channel="STV.ru"><title lang="ru">Студия «ПИРС» представляет. «Сольник». Сергей Арутюнов</title></programme>
+  <programme start="20270103110000 +0700" stop="20270103120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Театр живописи»</title></programme>
+  <programme start="20270103120000 +0700" stop="20270103130000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Год, который меня изменил (субтитры)</title></programme>
+  <programme start="20270103130000 +0700" stop="20270103133000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская елочных игрушек</title></programme>
+  <programme start="20270103133000 +0700" stop="20270103140000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Новый год</title></programme>
+  <programme start="20270103140000 +0700" stop="20270103143000 +0700" channel="STV.ru"><title lang="ru">«Здравый подход». Переедание (субтитры)</title></programme>
+  <programme start="20270103143000 +0700" stop="20270103150000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодние рецепты СССР (субтитры)</title></programme>
+  <programme start="20270103150000 +0700" stop="20270103230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 11-20 серии</title></programme>
+  <programme start="20270103230000 +0700" stop="20270104030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270104030000 +0700" stop="20270104070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 11-15 серии</title></programme>
+  <programme start="20270104070000 +0700" stop="20270104080000 +0700" channel="STV.ru"><title lang="ru">«НЛП. Дети». Мой ребенок боится выступать на публике</title></programme>
+  <programme start="20270104080000 +0700" stop="20270104090000 +0700" channel="STV.ru"><title lang="ru">«НЛП. Дети». Как вовлечь ребенка в процесс подготовки к Новому году?</title></programme>
+  <programme start="20270104090000 +0700" stop="20270104100000 +0700" channel="STV.ru"><title lang="ru">«НЛП. Дети». Новогодний переполох</title></programme>
+  <programme start="20270104100000 +0700" stop="20270104110000 +0700" channel="STV.ru"><title lang="ru">«НЛП. Дети». Новый год с папой (субтитры)</title></programme>
+  <programme start="20270104110000 +0700" stop="20270104120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Лица Эпохи»</title></programme>
+  <programme start="20270104120000 +0700" stop="20270104123000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Производство итальянского мороженого</title></programme>
+  <programme start="20270104123000 +0700" stop="20270104130000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Производство новогодних елочных игрушек</title></programme>
+  <programme start="20270104130000 +0700" stop="20270104133000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Студия праздничного декора</title></programme>
+  <programme start="20270104133000 +0700" stop="20270104140000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская елочных игрушек</title></programme>
+  <programme start="20270104140000 +0700" stop="20270104143000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Производство новогоднего декора (субтитры)</title></programme>
+  <programme start="20270104143000 +0700" stop="20270104150000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская подарков из шоколада (субтитры)</title></programme>
+  <programme start="20270104150000 +0700" stop="20270104230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 16-25 серии</title></programme>
+  <programme start="20270104230000 +0700" stop="20270105030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270105030000 +0700" stop="20270105070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 16-20 серии</title></programme>
+  <programme start="20270105070000 +0700" stop="20270105080000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Один и навсегда</title></programme>
+  <programme start="20270105080000 +0700" stop="20270105090000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Любовь как в кино</title></programme>
+  <programme start="20270105090000 +0700" stop="20270105100000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Новогоднее чудо</title></programme>
+  <programme start="20270105100000 +0700" stop="20270105110000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Праздник, который мне подарили (субтитры)</title></programme>
+  <programme start="20270105110000 +0700" stop="20270105120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Неравный брак»</title></programme>
+  <programme start="20270105120000 +0700" stop="20270105123000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Банщик</title></programme>
+  <programme start="20270105123000 +0700" stop="20270105130000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Мастер чайных церемоний</title></programme>
+  <programme start="20270105130000 +0700" stop="20270105133000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Дед Мороз</title></programme>
+  <programme start="20270105133000 +0700" stop="20270105140000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Новый год</title></programme>
+  <programme start="20270105140000 +0700" stop="20270105143000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Дед Мороз меняет профессию (субтитры)</title></programme>
+  <programme start="20270105143000 +0700" stop="20270105150000 +0700" channel="STV.ru"><title lang="ru">«Знай себе цену». Кондитер (субтитры)</title></programme>
+  <programme start="20270105150000 +0700" stop="20270105230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 21-30 серии</title></programme>
+  <programme start="20270105230000 +0700" stop="20270106030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270106030000 +0700" stop="20270106070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 21-25 серии</title></programme>
+  <programme start="20270106070000 +0700" stop="20270106080000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Я его вдохновила</title></programme>
+  <programme start="20270106080000 +0700" stop="20270106090000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Любовь на расстоянии</title></programme>
+  <programme start="20270106090000 +0700" stop="20270106100000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Чего хочет женщина?</title></programme>
+  <programme start="20270106100000 +0700" stop="20270106110000 +0700" channel="STV.ru"><title lang="ru">«НЛП. О женском». Год, который меня изменил (субтитры)</title></programme>
+  <programme start="20270106110000 +0700" stop="20270106120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Ботаника»</title></programme>
+  <programme start="20270106120000 +0700" stop="20270106123000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Фантазеры</title></programme>
+  <programme start="20270106123000 +0700" stop="20270106130000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Звезда</title></programme>
+  <programme start="20270106130000 +0700" stop="20270106133000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Милочка</title></programme>
+  <programme start="20270106133000 +0700" stop="20270106140000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Должно быть по-моему</title></programme>
+  <programme start="20270106140000 +0700" stop="20270106143000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Подруги (субтитры)</title></programme>
+  <programme start="20270106143000 +0700" stop="20270106150000 +0700" channel="STV.ru"><title lang="ru">«Дневники матери». Другие (субтитры)</title></programme>
+  <programme start="20270106150000 +0700" stop="20270106230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 26-35 серии</title></programme>
+  <programme start="20270106230000 +0700" stop="20270107010000 +0700" channel="STV.ru"><title lang="ru">«Большое морское путешествие»</title></programme>
+  <programme start="20270107010000 +0700" stop="20270107030000 +0700" channel="STV.ru"><title lang="ru">Концерт Камерного оркестра и учащихся ЦМШ – Академии исполнительского искусства</title></programme>
+  <programme start="20270107030000 +0700" stop="20270107070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 26-30 серии</title></programme>
+  <programme start="20270107070000 +0700" stop="20270107080000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Три сестры»</title></programme>
+  <programme start="20270107080000 +0700" stop="20270107100000 +0700" channel="STV.ru"><title lang="ru">«Музыка Германии»</title></programme>
+  <programme start="20270107100000 +0700" stop="20270107105500 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Дети и судьбы»</title></programme>
+  <programme start="20270107105500 +0700" stop="20270107121500 +0700" channel="STV.ru"><title lang="ru">«Новый год шагает по планете» (дирижер М. Голиков)</title></programme>
+  <programme start="20270107121500 +0700" stop="20270107131000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Сказочники» русской живописи</title></programme>
+  <programme start="20270107131000 +0700" stop="20270107145500 +0700" channel="STV.ru"><title lang="ru">«Сновидения» (дирижер Д. Васильев)</title></programme>
+  <programme start="20270107145500 +0700" stop="20270107155000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Ёлкин век»</title></programme>
+  <programme start="20270107155000 +0700" stop="20270107171500 +0700" channel="STV.ru"><title lang="ru">«Мендельсон, Чайковский, Шуман» (Омский академический симфонический оркестр, дирижер М. Голиков)</title></programme>
+  <programme start="20270107171500 +0700" stop="20270107190500 +0700" channel="STV.ru"><title lang="ru">Александр Князев и Омский академический симфонический оркестр, дирижер М. Голиков</title></programme>
+  <programme start="20270107190500 +0700" stop="20270107202000 +0700" channel="STV.ru"><title lang="ru">Фортепианный дуэт Людмила Берлинская, Артур Ансель и Омский академический симфонический оркестр, дирижер М. Голиков</title></programme>
+  <programme start="20270107202000 +0700" stop="20270107220000 +0700" channel="STV.ru"><title lang="ru">«Сновидения» (дирижер М. Голиков)</title></programme>
+  <programme start="20270107220000 +0700" stop="20270107230000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Магия искусства»</title></programme>
+  <programme start="20270107230000 +0700" stop="20270108030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270108030000 +0700" stop="20270108070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 31-35 серии</title></programme>
+  <programme start="20270108070000 +0700" stop="20270108080000 +0700" channel="STV.ru"><title lang="ru">«Это нормально». У меня нет новогоднего настроения</title></programme>
+  <programme start="20270108080000 +0700" stop="20270108090000 +0700" channel="STV.ru"><title lang="ru">«Это нормально». Новый год. Это нормально!</title></programme>
+  <programme start="20270108090000 +0700" stop="20270108100000 +0700" channel="STV.ru"><title lang="ru">«Это нормально». Спокойный Новый год</title></programme>
+  <programme start="20270108100000 +0700" stop="20270108110000 +0700" channel="STV.ru"><title lang="ru">«Это нормально». Новый год как психологическая практика (субтитры)</title></programme>
+  <programme start="20270108110000 +0700" stop="20270108120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Неизвестные известные»</title></programme>
+  <programme start="20270108120000 +0700" stop="20270108123000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Праздничная кухня</title></programme>
+  <programme start="20270108123000 +0700" stop="20270108130000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Рецепты из советских фильмов</title></programme>
+  <programme start="20270108130000 +0700" stop="20270108133000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодний стол в СССР</title></programme>
+  <programme start="20270108133000 +0700" stop="20270108140000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодний выпуск</title></programme>
+  <programme start="20270108140000 +0700" stop="20270108143000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодние рецепты СССР (субтитры)</title></programme>
+  <programme start="20270108143000 +0700" stop="20270108150000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Советские рецепты для новогоднего стола (субтитры)</title></programme>
+  <programme start="20270108150000 +0700" stop="20270108230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 31-40 серии</title></programme>
+  <programme start="20270108230000 +0700" stop="20270109030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270109030000 +0700" stop="20270109070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 36-40 серии</title></programme>
+  <programme start="20270109070000 +0700" stop="20270109080000 +0700" channel="STV.ru"><title lang="ru">«Классики». Оксана Барковская</title></programme>
+  <programme start="20270109080000 +0700" stop="20270109090000 +0700" channel="STV.ru"><title lang="ru">«Классики». Олег Есенин</title></programme>
+  <programme start="20270109090000 +0700" stop="20270109100000 +0700" channel="STV.ru"><title lang="ru">«Классики». Александр Носовский</title></programme>
+  <programme start="20270109100000 +0700" stop="20270109110000 +0700" channel="STV.ru"><title lang="ru">«Это нормально». Спокойный Новый год</title></programme>
+  <programme start="20270109110000 +0700" stop="20270109120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Дамский «каприз»</title></programme>
+  <programme start="20270109120000 +0700" stop="20270109123000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Производство итальянского мороженого</title></programme>
+  <programme start="20270109123000 +0700" stop="20270109130000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Производство новогодних елочных игрушек</title></programme>
+  <programme start="20270109130000 +0700" stop="20270109133000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Студия праздничного декора</title></programme>
+  <programme start="20270109133000 +0700" stop="20270109140000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская елочных игрушек</title></programme>
+  <programme start="20270109140000 +0700" stop="20270109143000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Производство новогоднего декора (субтитры)</title></programme>
+  <programme start="20270109143000 +0700" stop="20270109150000 +0700" channel="STV.ru"><title lang="ru">«Мама в деле». Мастерская подарков из шоколада (субтитры)</title></programme>
+  <programme start="20270109150000 +0700" stop="20270109230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 36-45 серии</title></programme>
+  <programme start="20270109230000 +0700" stop="20270110030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270110030000 +0700" stop="20270110070000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 41-45 серии</title></programme>
+  <programme start="20270110070000 +0700" stop="20270110090000 +0700" channel="STV.ru"><title lang="ru">Студия «ПИРС» представляет. «Не по плану». Группа «Те100стерон»</title></programme>
+  <programme start="20270110090000 +0700" stop="20270110100000 +0700" channel="STV.ru"><title lang="ru">Студия ПИРС представляет: «Открытая студия «Радио Сибирь». Бурито</title></programme>
+  <programme start="20270110100000 +0700" stop="20270110110000 +0700" channel="STV.ru"><title lang="ru">«НЛП. Дети». Новогодний переполох</title></programme>
+  <programme start="20270110110000 +0700" stop="20270110120000 +0700" channel="STV.ru"><title lang="ru">«Читаем живопись». «Натюрморт»</title></programme>
+  <programme start="20270110120000 +0700" stop="20270110123000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Праздничная кухня</title></programme>
+  <programme start="20270110123000 +0700" stop="20270110130000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Рецепты из советских фильмов</title></programme>
+  <programme start="20270110130000 +0700" stop="20270110133000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодний стол в СССР</title></programme>
+  <programme start="20270110133000 +0700" stop="20270110140000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодний выпуск</title></programme>
+  <programme start="20270110140000 +0700" stop="20270110143000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Новогодние рецепты СССР (субтитры)</title></programme>
+  <programme start="20270110143000 +0700" stop="20270110150000 +0700" channel="STV.ru"><title lang="ru">«Вкусно по ГОСТу». Советские рецепты для новогоднего стола (субтитры)</title></programme>
+  <programme start="20270110150000 +0700" stop="20270110230000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 41-50 серии</title></programme>
+  <programme start="20270110230000 +0700" stop="20270111030000 +0700" channel="STV.ru"><title lang="ru">Клипотека ПИ ФМ</title></programme>
+  <programme start="20270111030000 +0700" stop="20270111040000 +0700" channel="STV.ru"><title lang="ru">«Цена любви к тебе» (т/с), 46-50 серии 16+ Новости Смотреть Программа передач Объявления О Нас Сотрудники Связаться с нами Разместить у нас рекламу Наружная реклама Наши сетевые партнёры Политика в отношении обработки персональных данных Все права на любые материалы, опубликованные на сайте "Телерадиокомпании СТВ", защищены в соответствии с законодательством Российской Федерации. При любом использовании материалов сайта ссылка на него обязательна. При использовании материалов в сети Интернет гиперссылка на www.stv-tv.ru обязательна. ©2009-2026 Телекомпания СТВ ▲</title></programme>
 </tv>
